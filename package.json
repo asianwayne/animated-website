@@ -1,0 +1,6 @@
+{
+  "name": "ruixing-perfumes-static",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static HTML, CSS, and vanilla JavaScript build of the Ruixing Perfumes landing page."
+}
